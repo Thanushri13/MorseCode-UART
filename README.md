@@ -171,7 +171,7 @@ Add the following images or GIFs to showcase your project:
 
 ## 👨‍💻 Author
 
-**Jesi**
+**Thanushri**
 
 Embedded Systems | AVR Programming | Bare-Metal Development
 
